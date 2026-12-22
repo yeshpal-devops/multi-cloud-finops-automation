@@ -1,7 +1,10 @@
 # Multi-Cloud FinOps Allocation & Budget Monitor
 
-**Portfolio reference lab · standalone repository · sandbox only**
+![Multi-Cloud FinOps — reference architecture](docs/engineering-architecture.svg)
 
+[Engineering design notes](docs/engineering-notes.md) · [Repository files](https://github.com/yeshpal-devops/multi-cloud-finops-automation)
+
+**Portfolio reference lab · standalone repository · sandbox only**
 
 Normalize synthetic Azure/AWS/GCP cost records into a monthly owner and currency summary. Decimal arithmetic avoids floating-point drift; currencies remain separate. Unknown ownership is assigned UNALLOCATED. The report flags budget overruns without claiming savings or converting exchange rates.
 
@@ -24,6 +27,8 @@ Next: ingestion using approved Azure Cost Management exports and equivalent clou
 
 ## Repository layout
 
+- `docs/engineering-architecture.svg` — architecture visual.
+- `docs/engineering-notes.md` — design, boundaries and verification.
 - `finops.py`
 - `sample-budgets.json`
 - `sample-costs.csv`
